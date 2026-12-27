@@ -73,12 +73,12 @@ h1 b{padding-bottom:.14em;margin-bottom:-.14em}
 <nav>
 <a class="b" id="tel" href="tel:+79531838995"><strong>+7 953 183-89-95</strong><small>Нажмите, чтобы позвонить</small></a>
 <a class="b" href="https://t.me/+79531838995" target="_blank" rel="noopener">Telegram</a>
-<a class="b" id="vk" href="https://vk.com/vampyrical" role="button">ВКонтакте</a>
+<a class="b" id="vk" href="https://vk.com/vampyrical" target="_blank" rel="noopener">ВКонтакте</a>
 </nav>
 <button class="copy" id="copy">Скопировать номер</button>
 </div></main>
 <script>
-const VK=''; // сюда ссылку на профиль
+const VK='https://vk.com/vampyrical'; // сюда ссылку на профиль
 const vk=document.getElementById('vk');
 if(VK){vk.href=VK;vk.target='_blank';vk.rel='noopener'}
 else vk.onclick=e=>{e.preventDefault();vk.textContent='Скоро добавлю';setTimeout(()=>vk.textContent='ВКонтакте',1600)};
